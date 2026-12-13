@@ -1,0 +1,47 @@
+body { margin: 0; font-family: "Kodchasan", "TH Kodchasal", sans-serif; color: #222; }
+
+/* เมนูซ้าย */
+.menu { background: #f6e8f3; padding: 8px 12px 20px; }
+.menu h1 { text-align: center; color: #5b2a86; margin: 8px 0; }
+.menu a { display: block; padding: 4px 8px; color: #3b1a70; border-radius: 6px; transition: .2s; }
+.menu a:hover { background: #5b2a86; color: #ffe14d; padding-left: 16px; }
+
+/* หน้าเนื้อหา */
+.content { background: #fdf3d8; }
+.content main { max-width: 760px; margin: auto; padding: 16px 24px 40px; text-align: center; line-height: 1.7; }
+.content h2 { font-size: 2rem; color: #5b2a86; margin: 8px 0 16px; }
+.content ul { text-align: left; display: inline-block; }
+.content ul.cols { columns: 3 170px; display: block; }
+figure { margin: 16px 0; }
+figure img { max-width: 100%; max-height: 320px; border-radius: 10px; box-shadow: 0 4px 14px #0003; }
+figcaption { font-size: .85rem; color: #666; }
+blockquote { font-size: 1.5rem; font-weight: 700; color: #7a4d00; margin: 16px 0; }
+
+/* แบนเนอร์เคลื่อนไหว */
+.banner { height: 100vh; overflow: hidden; position: relative; color: #fff;
+  background: linear-gradient(110deg, #3b1066, #6d2a9c, #b9801c, #6d2a9c, #3b1066);
+  background-size: 300% 100%; animation: flow 12s ease-in-out infinite; }
+header { position: relative; height: 100%; display: flex; align-items: center; justify-content: center; gap: 3vw; }
+.logo { height: 80vh; max-height: 22vw; aspect-ratio: 1; border-radius: 50%; background: #fff;
+  display: grid; place-items: center; animation: float 3s ease-in-out infinite, glow 2s ease-in-out infinite alternate; }
+.logo img { width: 92%; height: 92%; object-fit: contain; }
+header h1 { margin: 0; font-size: min(22vh, 5.5vw); text-shadow: 2px 3px 8px #0008; animation: slide-in 1.2s ease-out both; }
+header p { margin: 0; font-size: min(10vh, 2.4vw); color: #ffe14d; animation: slide-up 1.2s .6s ease-out both; }
+.arrows { position: absolute; font-size: 9vh; color: #fff9; white-space: nowrap; animation: move 4s linear infinite; }
+.arrows.top { top: 2vh; }
+.arrows.bottom { bottom: 2vh; animation-direction: reverse; }
+.dots { position: absolute; top: 12vh; left: 2vw; width: 9vw; height: 76vh;
+  background: radial-gradient(circle, #fff 22%, transparent 25%) 0 0 / 3vw 3vw; animation: blink 2s ease-in-out infinite alternate; }
+.bubble { position: absolute; bottom: -12vh; width: 6vh; height: 6vh; border: 3px solid #fff8; border-radius: 50%; animation: rise 6s linear infinite; }
+.b1 { left: 78%; }
+.b2 { left: 86%; animation-delay: 2s; }
+.b3 { left: 93%; animation-delay: 4s; }
+
+@keyframes flow { 0%, 100% { background-position: 0 0; } 50% { background-position: 100% 0; } }
+@keyframes float { 0%, 100% { transform: translateY(-4vh); } 50% { transform: translateY(4vh); } }
+@keyframes glow { from { box-shadow: 0 0 6px #ffe14d; } to { box-shadow: 0 0 30px 8px #ffe14d; } }
+@keyframes slide-in { from { transform: translateX(60vw); opacity: 0; } }
+@keyframes slide-up { from { transform: translateY(20vh); opacity: 0; } }
+@keyframes move { from { left: -40vw; } to { left: 100vw; } }
+@keyframes blink { from { opacity: .2; } to { opacity: .9; } }
+@keyframes rise { to { transform: translateY(-130vh); } }
